@@ -24,7 +24,7 @@ When you open the index.html file, a menu will appear giving you two options.
 
 	* **Validation:** The necessary network conditions will appear at the top. Once configured, click on “Check again.” If everything is OK, the conditions above will say ‘OK’ instead of “KO.” If not, it will remain as “KO” and there will be an error message in the logs.
 
-	* **Export:** f the solution is correct, you can use the Get my config button to export your configuration to a .json file
+	* **Export:** the solution is correct, you can use the Get my config button to export your configuration to a .json file
 
 	![alt text](image-1.png)
 	![alt text](image.png)
@@ -46,6 +46,8 @@ When you open the index.html file, a menu will appear giving you two options.
 - [Cómo calcular la máscara de subred - Profesional Review](https://www.profesionalreview.com/2020/03/07/calcular-la-mascara-de-subred/) - Introductory article on subnet mask calculation
 
 The majority of learning came from peer collaboration and hands-on practice with the NetPractice interface. All submitted configurations were created and understood independently.
+
+Don't use AI, because my friends mparra-s and danielji solved my doubts about how to calculate subnets faster.
 
 ## Submission Details
 
